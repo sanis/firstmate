@@ -1,0 +1,49 @@
+tests/fm-backend-t3code.test.sh
+  s_f58b3820018fad::t_8fee3fa7e39e2b 2435-2501,2646-2685,2689,2875-2877,2893
+bin/fm-t3-answer.sh
+  s_f58b3820018fad::t_5112a140355f9d 10-12
+docs/verification/runtime-backends.md
+  s_f58b3820018fad::t_8de85fa65d271d 2918-2951,2953-2957,2959-2973,3014,3028-3029
+  s_f58b3820018fad::t_909fad54200910 2952,2958
+tests/t3-fake-server.mjs
+  s_f58b3820018fad::t_0d3b59be9e4407 23-38,84-102,121-153,264-268,270,319-325,343,380-391,414-416,455,461,463-466
+bin/fm-t3-mcp.mjs
+  s_f58b3820018fad::t_dd1adaca266d5e 47-48,86,95-96,102-103,132-133,138-142
+  s_f58b3820018fad::t_2e43bf06d49f8c 198-199
+  s_f58b3820018fad::t_3d20c548702d11 709
+  s_f58b3820018fad::t_c55b53dc0316ce 1033-1035,1037,1039-1046
+  s_f58b3820018fad::t_ecb2a9966ff312 1122
+  s_f58b3820018fad::t_2e175bfad51a46 1143
+  s_f58b3820018fad::t_1d21d80309e6fd 1161
+  s_f58b3820018fad::t_deec85b941a0a4 941
+  s_f58b3820018fad::t_549a37680dafd1 857-865
+  s_f58b3820018fad::t_d5db0e9bb3f4ab 183-188
+  s_f58b3820018fad::t_17ea07149f5835 558-565,567-569
+  s_f58b3820018fad::t_cc9effed5b5f72 501-527,532,534-535
+  s_f58b3820018fad::t_7d6d59b959ac6e 816-818,822-824
+  s_f58b3820018fad::t_042a8c35a536ab 143
+tests/fm-t3-mcp.test.sh
+  s_f58b3820018fad::t_df172377db97c9 945-948,950-951
+  s_f58b3820018fad::t_1a9272c9ba5c0d 764-766,783,785,803-900,904-944,949,952-956,989-995
+  s_f58b3820018fad::t_fabd64902c30c0 901-903
+tests/t3-fake-lib.sh
+  s_f58b3820018fad::t_4a37648836ae88 66-72
+docs/t3code-backend.md
+  s_f58b3820018fad::t_5112a140355f9d 16,74,82-84,127,210-211,219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0b0d0a51049222cbb6801497e2f30535e04b7b1e",
+  "prompts": {},
+  "sessions": {
+    "s_f58b3820018fad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "211fa9d0-851b-4c71-8df8-bfae541360bf",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
