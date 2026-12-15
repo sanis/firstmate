@@ -1,0 +1,49 @@
+tests/t3-fake-lib.sh
+  s_58f414c99f7610::t_b608f9e7c6698d 118
+bin/fm-t3-retitle.sh
+  s_58f414c99f7610::t_f4a31f920f04cc 1-71,83-97,99,101-140
+  s_58f414c99f7610::t_8448711faa783b 72-82,98,100
+tests/t3-fake-server.mjs
+  s_58f414c99f7610::t_f98c4aca5fcd5f 82,392-397
+  s_58f414c99f7610::t_3a9d640e6c0375 398
+bin/fm-spawn.sh
+  s_58f414c99f7610::t_1e2af4db3c4197 5654-5658,5671,5696
+bin/backends/t3code.sh
+  s_58f414c99f7610::t_94b84b0f0bda40 124-154
+bin/fm-tasks-axi.sh
+  s_58f414c99f7610::t_f359646d763f49 21-26,96-107,172-185
+  s_58f414c99f7610::t_5e1877a5fa4a59 186-187
+tests/fm-t3-mcp.test.sh
+  s_58f414c99f7610::t_b608f9e7c6698d 366-406,1011
+bin/fm-t3-mcp.mjs
+  s_58f414c99f7610::t_85cb18f4f71a6e 120-128,1226-1243,1330
+docs/scripts.md
+  s_58f414c99f7610::t_dbda134fd74a9d 106
+tests/fm-backend-t3code.test.sh
+  s_58f414c99f7610::t_4c1340cd8f6a3f 1784
+  s_58f414c99f7610::t_2a3b3a47b8c357 1632,1644,1648-1650,1652,1655,1704,1716-1722,1749,1776,1779,1783,1787,1793
+  s_58f414c99f7610::t_3f140d5343ff74 1550,1584-1631,1633-1643,1645-1647,1651,1653-1654,1656-1703,1705-1715,1723-1748,1750-1775,1777-1778,1780-1782,1785-1786,1788-1792,1794-1801,1968,3112-3116
+docs/verification/runtime-backends.md
+  s_58f414c99f7610::t_dbda134fd74a9d 3002-3016
+docs/t3code-backend.md
+  s_58f414c99f7610::t_2027b60402be36 293-294
+  s_58f414c99f7610::t_dbda134fd74a9d 88,95,133-148,291-292,295
+bin/fm-backlog-transition-lib.sh
+  s_58f414c99f7610::t_8ee49d24a36f9f 478-519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26452532981cb7f4c43ba06f30981e6661c01d7c",
+  "prompts": {},
+  "sessions": {
+    "s_58f414c99f7610": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "107bdfbc-b592-4695-b2f3-1dd197a4d07f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
