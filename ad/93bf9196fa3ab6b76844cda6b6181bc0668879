@@ -1,0 +1,19 @@
+bin/fm-wake-lib.sh
+  s_427c61885669df::t_a51703dc9768d8 153-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad93bf9196fa3ab6b76844cda6b6181bc0668879",
+  "prompts": {},
+  "sessions": {
+    "s_427c61885669df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "66d5810c-6e9f-44d5-aa65-2e483f7cb587",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
