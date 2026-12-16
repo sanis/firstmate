@@ -1,0 +1,44 @@
+bin/fm-turnend-guard.sh
+  s_75c4b1f339e9a0::t_29f13e17f2ecbc 90-91
+  s_75c4b1f339e9a0::t_d5624776302860 87,539-546,548-551
+  s_75c4b1f339e9a0::t_6d0c69917a725d 606
+  s_75c4b1f339e9a0::t_daac82b60ee713 86,88-89,547,552-554,603-605,607-609
+docs/turnend-guard.md
+  s_75c4b1f339e9a0::t_3d9b581c61bb98 121,450-452,473
+bin/fm-lock.sh
+  s_75c4b1f339e9a0::t_bd15f3d7d9fc91 82-91,281,309,312
+  s_75c4b1f339e9a0::t_b995276789f0b9 46-51
+tests/fm-turnend-guard.test.sh
+  s_75c4b1f339e9a0::t_aad31f3cbbfd27 2329,2333,2359,2363,2390-2391,2394-2396,2398-2402,2404-2405,2845
+  s_75c4b1f339e9a0::t_6d0c69917a725d 2307-2328,2330-2332,2334-2358,2360-2362,2364-2389,2392-2393,2397,2403
+bin/fm-session-lock-lib.sh
+  s_75c4b1f339e9a0::t_9bdd098cf7f8e3 16-17,866-874,883,893,895-896
+  s_75c4b1f339e9a0::t_d0e778937bf4d0 894
+bin/fm-claude-stop-autoarm.sh
+  s_75c4b1f339e9a0::t_b995276789f0b9 266
+docs/watcher-continuity.md
+  s_75c4b1f339e9a0::t_3d9b581c61bb98 105
+tests/lib.sh
+  s_75c4b1f339e9a0::t_cc03bfd4c5b7eb 661-682
+tests/fm-session-lock-ancestry.test.sh
+  s_75c4b1f339e9a0::t_cc03bfd4c5b7eb 1989,2037
+  s_75c4b1f339e9a0::t_9bafd50528c6e7 1962-1988,1990-1991,1993-2004,2006-2033,2035-2036,2038-2055,2057-2087,2123-2124
+  s_75c4b1f339e9a0::t_cce80b645d2542 519-613,2097
+  s_75c4b1f339e9a0::t_c07e9fce744238 1992,2005,2034,2056
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a5d550c9ec1d804bffdfc02442a3e53fafa5fb5",
+  "prompts": {},
+  "sessions": {
+    "s_75c4b1f339e9a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb02bdb2-df71-44e8-b0d5-242822a21b94",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
