@@ -1,0 +1,30 @@
+bin/fm-wake-lib.sh
+  s_11bcc206ac89c1::t_7f334a8fadf94e 125-143,145
+  s_11bcc206ac89c1::t_02c9f2c74aee15 198,208-211
+  s_11bcc206ac89c1::t_a3c5a3f092753d 185-188
+tests/fm-pending-reply.test.sh
+  s_11bcc206ac89c1::t_d769c8c2ebc92b 43-45,2418-2430,2433-2441,2443-2447,2450-2453,2455-2456,2458-2462,2576
+  s_11bcc206ac89c1::t_64604704088cdc 2431-2432,2442,2448-2449,2454,2457
+bin/fm-pending-reply-lib.sh
+  s_11bcc206ac89c1::t_b84c4f64183cc0 1124,1126-1137
+tests/fm-watcher-lock.test.sh
+  s_11bcc206ac89c1::t_6076555e5ea911 2918
+  s_11bcc206ac89c1::t_029725b54fa52a 2727-2758,2760-2788,2790-2791,2793-2795,2797-2802
+  s_11bcc206ac89c1::t_d4e9d5501c99dc 2759,2789,2792,2796
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1429a829640782d8dcd280030c5dabe6b98ee4ff",
+  "prompts": {},
+  "sessions": {
+    "s_11bcc206ac89c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2f1ff95-fea0-4283-811c-6068c1ee72bc",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
