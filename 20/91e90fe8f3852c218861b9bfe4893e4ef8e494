@@ -1,0 +1,30 @@
+tests/fm-watcher-lock.test.sh
+  s_9922ce5c33e3b9::t_fc67bf431bf1b2 2741-2760
+  s_9922ce5c33e3b9::t_76eabac6cbb4f5 2727-2740,2761-2822,2938
+bin/fm-wake-lib.sh
+  s_afd661e843d933::t_4b37d6773d3045 125-145,147,187-190,200,210-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2091e90fe8f3852c218861b9bfe4893e4ef8e494",
+  "prompts": {},
+  "sessions": {
+    "s_9922ce5c33e3b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a38eed1-71c3-4433-86fb-a478a89f6f7d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    },
+    "s_afd661e843d933": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fadb4cba-0933-4e71-8762-51b3bd3a0db4",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
