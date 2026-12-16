@@ -1,0 +1,31 @@
+== real /bin/ps wrapped to exit with chosen status after printing real answer; real pid 22967
+/var/folders/b8/p7dyhngn7l591759f0_ngqr40000gn/T/tmp.nfx4EPSAqc/base-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[BASE] ps->exit 0 | fm_pid_identity rc=0 out='Wed Dec 16 12:38:40 2026     sleep 300'
+[BASE] ps->exit 0 | fm_pid_start_time rc=0 out='Wed Dec 16 12:38:40 2026'
+/var/folders/b8/p7dyhngn7l591759f0_ngqr40000gn/T/tmp.nfx4EPSAqc/base-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[BASE] ps->exit 139 | fm_pid_identity rc=1 out=''
+[BASE] ps->exit 139 | fm_pid_start_time rc=1 out=''
+/var/folders/b8/p7dyhngn7l591759f0_ngqr40000gn/T/tmp.nfx4EPSAqc/base-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[BASE] ps->exit 1 | fm_pid_identity rc=1 out=''
+[BASE] ps->exit 1 | fm_pid_start_time rc=1 out=''
+/var/folders/b8/p7dyhngn7l591759f0_ngqr40000gn/T/tmp.nfx4EPSAqc/base-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[BASE] ps->exit 128 | fm_pid_identity rc=1 out=''
+[BASE] ps->exit 128 | fm_pid_start_time rc=1 out=''
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[HEAD] ps->exit 0 | fm_pid_identity rc=0 out='Wed Dec 16 12:38:40 2026     sleep 300'
+[HEAD] ps->exit 0 | fm_pid_start_time rc=0 out='Wed Dec 16 12:38:40 2026'
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[HEAD] ps->exit 139 | fm_pid_identity rc=0 out='Wed Dec 16 12:38:40 2026     sleep 300'
+[HEAD] ps->exit 139 | fm_pid_start_time rc=0 out='Wed Dec 16 12:38:40 2026'
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[HEAD] ps->exit 1 | fm_pid_identity rc=1 out=''
+[HEAD] ps->exit 1 | fm_pid_start_time rc=1 out=''
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+[HEAD] ps->exit 128 | fm_pid_identity rc=1 out=''
+[HEAD] ps->exit 128 | fm_pid_start_time rc=1 out=''
+== dead pid, real ps exits 1 no output (no shim)
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+HEAD dead pid rc=1 out=''
+== dead pid with shim exit 139 (no output from real ps)
+bin/fm-wake-lib.sh:.:14: no such file or directory: {run-worktree}/fm-path-lib.sh
+HEAD dead pid+139 rc=1 out=''
