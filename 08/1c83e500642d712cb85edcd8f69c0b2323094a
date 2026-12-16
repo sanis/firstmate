@@ -1,0 +1,41 @@
+bin/fm-pending-reply-lib.sh
+  s_11bcc206ac89c1::t_b84c4f64183cc0 1124,1126-1129,1135-1139
+  s_11bcc206ac89c1::t_ec1ec9926f02c8 1130-1134
+bin/fm-wake-lib.sh
+  s_11bcc206ac89c1::t_bc3aaae3ae9d00 139,141
+  s_11bcc206ac89c1::t_a3c5a3f092753d 187-190
+  s_11bcc206ac89c1::t_ec1ec9926f02c8 129-133
+  s_11bcc206ac89c1::t_7f334a8fadf94e 125-128,134-138,140,142-145,147
+  s_11bcc206ac89c1::t_02c9f2c74aee15 200,210-213
+tests/fm-remote-job-process-start.test.sh
+  s_11bcc206ac89c1::t_ec1ec9926f02c8 122-180,312
+bin/fm-remote-job-lib.sh
+  s_11bcc206ac89c1::t_3afab29e5157cc 980,995-999,1002-1006
+  s_11bcc206ac89c1::t_ec1ec9926f02c8 1000-1001
+tests/fm-watcher-lock.test.sh
+  s_11bcc206ac89c1::t_d4e9d5501c99dc 2779,2808,2810,2816
+  s_11bcc206ac89c1::t_029725b54fa52a 2727,2729-2730,2743-2744,2746,2754-2756,2768-2772,2775-2778,2780-2781,2783,2786-2791,2796-2807,2817-2820
+  s_11bcc206ac89c1::t_4b5c4d1f7536d1 2736-2740,2761-2767,2782,2784-2785,2792-2795,2809,2811-2815
+  s_11bcc206ac89c1::t_ec1ec9926f02c8 2734-2735,2773-2774
+  s_11bcc206ac89c1::t_7d2cdb782d2c76 2822
+  s_11bcc206ac89c1::t_6076555e5ea911 2963
+  s_11bcc206ac89c1::t_310260bf02392d 2728,2742,2745,2747-2752
+  s_11bcc206ac89c1::t_d61de0c7ce6c60 2731-2733
+  s_11bcc206ac89c1::t_9def2bb0bea4f2 2741,2753,2757-2760,2821,2823-2847,2964
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "081c83e500642d712cb85edcd8f69c0b2323094a",
+  "prompts": {},
+  "sessions": {
+    "s_11bcc206ac89c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2f1ff95-fea0-4283-811c-6068c1ee72bc",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
