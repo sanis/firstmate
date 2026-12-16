@@ -1,0 +1,19 @@
+docs/configuration.md
+  s_d70b85816771fa::t_94b8b9ee8f2515 4000
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "19b1dcf965ef161ec701e30681fdf7f811ff0eae",
+  "prompts": {},
+  "sessions": {
+    "s_d70b85816771fa": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3fef4ba2-458c-4d59-a522-0a43e249e74a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
