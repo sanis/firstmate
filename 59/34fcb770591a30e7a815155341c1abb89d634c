@@ -1,0 +1,19 @@
+bin/fm-wake-lib.sh
+  s_0bd802b5ac38fc::t_f61ec318a39f10 125-135,194-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5934fcb770591a30e7a815155341c1abb89d634c",
+  "prompts": {},
+  "sessions": {
+    "s_0bd802b5ac38fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a1afbb37-2834-4805-bf13-1ce2d85a30ee",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
