@@ -1,0 +1,19 @@
+tests/fm-watcher-lock.test.sh
+  s_69fcc61bb4f519::t_b8642dafe02936 2816
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2ca667d8c057f2f93d7f94d62fe2e8380aa699b7",
+  "prompts": {},
+  "sessions": {
+    "s_69fcc61bb4f519": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1aa35e30-e0fc-49d9-856e-07c32c50be7a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
