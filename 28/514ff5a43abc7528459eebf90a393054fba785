@@ -1,0 +1,25 @@
+tests/fm-session-lock-ancestry.test.sh
+  s_1a1e652fbc1a2d::t_0363b865298714 2092-2093
+  s_1a1e652fbc1a2d::t_b2ec09ce62a76d 2070
+  s_1a1e652fbc1a2d::t_7fe049e93b8f07 2080-2088
+bin/fm-lock.sh
+  s_1a1e652fbc1a2d::t_15ea07c1976d55 87-93
+docs/turnend-guard.md
+  s_1a1e652fbc1a2d::t_eaddd50a4c1be9 623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28514ff5a43abc7528459eebf90a393054fba785",
+  "prompts": {},
+  "sessions": {
+    "s_1a1e652fbc1a2d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e5f1032c-8371-451d-a855-7ed5bf971cfc",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
