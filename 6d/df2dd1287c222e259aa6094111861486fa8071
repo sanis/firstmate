@@ -1,0 +1,24 @@
+tests/fm-session-lock-ancestry.test.sh
+  s_b755130103ddf4::t_96bacb6a2a7ef0 2105-2177,2272
+docs/watcher-continuity.md
+  s_b755130103ddf4::t_707257ca5d0fc5 106
+bin/fm-lock.sh
+  s_b755130103ddf4::t_d4e134af702f4a 325-337
+  s_b755130103ddf4::t_707257ca5d0fc5 51-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ddf2dd1287c222e259aa6094111861486fa8071",
+  "prompts": {},
+  "sessions": {
+    "s_b755130103ddf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "34c13463-d305-4d86-b70f-9547d308a064",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Justinas Bolys <justinas.bolys@mediatech.one>"
+    }
+  }
+}
