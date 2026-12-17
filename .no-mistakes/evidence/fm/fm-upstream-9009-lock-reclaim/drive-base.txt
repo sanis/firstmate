@@ -1,0 +1,16 @@
+===== BASE f184e176 =====
+owner pid 19817 alive: yes; lock=19817 sidecar=S1
+--- caller session S2 (different): status
+lock: stale (pid 19817 dead or not a harness)
+rc=0
+--- caller session S2: acquire
+error: another live firstmate session holds the lock (pid 19817, session S1); operate read-only until resolved
+rc=1
+lock after: 19817
+--- caller session S1 (recorded): status
+lock: stale (pid 19817 dead or not a harness)
+rc=0
+--- caller session S1: acquire
+error: another live firstmate session holds the lock (pid 19817, session S1); operate read-only until resolved
+rc=1
+lock after: 19817 (owner pid was 19817)

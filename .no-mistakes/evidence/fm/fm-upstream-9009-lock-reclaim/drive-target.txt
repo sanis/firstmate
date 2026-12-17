@@ -1,0 +1,16 @@
+===== TARGET =====
+owner pid 20218 alive: yes; lock=20218 sidecar=S1
+--- caller session S2 (different): status
+lock: held by live pid 20218 whose identity cannot be read (reclaimable only by Claude session S1)
+rc=0
+--- caller session S2: acquire
+error: another live firstmate session holds the lock (pid 20218, session S1); operate read-only until resolved
+rc=1
+lock after: 20218
+--- caller session S1 (recorded): status
+lock: held by live pid 20218 whose identity cannot be read (reclaimable by this session)
+rc=0
+--- caller session S1: acquire
+lock acquired: harness pid 20778
+rc=0
+lock after: 20778 (owner pid was 20218)
